@@ -1,0 +1,9 @@
+# Yarışma verisi paylaşılmaz
+data/*
+!data/README.md
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
